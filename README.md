@@ -10,9 +10,9 @@
 <h1> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ </h1> 
 <br>
 
-I mostly follow people I've interacted with or just found cool but was too shy to interact with
-Please feel free to block me if you want me to unfollow <3
-DO PLEASE PLEASE tell me if I followed someone problematic !! It's hard to tell
-whos problematic and not ,, people are getting way too good at hiding it.
+I mostly follow people I've interacted with or just found cool but was too shy to interact with <br>
+Please feel free to block me if you want me to unfollow <3 <br>
+DO PLEASE PLEASE tell me if I followed someone problematic !! It's hard to tell <br> 
+whos problematic and not ,, people are getting way too good at hiding it.<br>
 
 
