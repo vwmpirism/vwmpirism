@@ -9,3 +9,6 @@
 <br>
 <h1> ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ </h1> 
 <br>
+
+
+i like,...following people....if theyre cool ..okay..? thans..
